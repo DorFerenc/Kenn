@@ -4,7 +4,7 @@ version = "0.0.0"
 description = "Weekly watcher for the Israeli government pages each KB item cites. It proposes; a human merges."
 requires-python = ">=3.13"
 dependencies = [
-  "httpx==0.28.1",
+  "httpx==0.29.0",
   "trafilatura==2.3.1",
   "PyGithub==2.10.0",
   "anthropic==2.8.0",
